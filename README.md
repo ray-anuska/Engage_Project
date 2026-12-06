@@ -1,6 +1,6 @@
 # Data Analysis for Automotive Industry
 
-This is a Web - based Application build as a project for Microsoft Engage 2022 Mentorship Program. The website was deployed here but may not be accessible due to the account having expired: [Automotive Data Analysis](https://cardataanalysis-engageproject.streamlit.app/). 
+This is a Web - based Application build as a project for Microsoft Engage 2022 Mentorship Program. Access the website here: [Automotive Data Analysis](https://cardataanalysis-engageproject.streamlit.app/). (In case, the website is unavailable please try installing locally using the instructions below). The application does not store any data. 
 
 Demo Video : https://youtu.be/RwXDOjSxBUU 
 
